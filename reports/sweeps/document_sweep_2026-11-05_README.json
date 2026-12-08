@@ -1,0 +1,229 @@
+{
+  "tool": "tools/document_check.py",
+  "skill": "/document",
+  "legacy_name": "/artifact-propagate",
+  "generated": "2026-11-05 23:10:58",
+  "artifacts": [
+    {
+      "artifact": "C:\\Users\\COMPUTER\\Documents\\GitHub\\zalizniak-diff-h7743-2688\\README.md",
+      "repo": "C:\\Users\\COMPUTER\\Documents\\GitHub\\zalizniak-diff",
+      "kind": "doc",
+      "surfaces": [
+        {
+          "id": "readme",
+          "phase": 1,
+          "label": "README.md",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "Artifact IS the README — durable change is the README edit itself, pending merge on branch h7743-dependabot-doc-note (PR gasyoun/zalizniak-diff#1); self-referential grep cannot hit"
+        },
+        {
+          "id": "claude_md",
+          "phase": 1,
+          "label": "CLAUDE.md",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "zalizniak-diff has no CLAUDE.md convention; adding repo-governance files exceeds this handoff's one-file-PR scope"
+        },
+        {
+          "id": "cold_start",
+          "phase": 1,
+          "label": "Cold-start doc (GEMINI.md / equivalent)",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "zalizniak-diff has no cold-start doc convention (no GEMINI.md/AGENTS.md); adding one exceeds the one-file-PR scope"
+        },
+        {
+          "id": "sibling_domain_docs",
+          "phase": 1,
+          "label": "Sibling domain docs (manual/roadmap/method docs)",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "No sibling doc governs Dependabot automation in zalizniak-diff; the only related sources are .github/dependabot.yml and .github/workflows/dependabot-auto-merge.yml, both linked from the new note"
+        },
+        {
+          "id": "metadoc",
+          "phase": 1,
+          "label": "Metadoc (<name>.meta.md)",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "zalizniak-diff carries no *.meta.md convention; a metadoc for a one-line operational README note would be empty boilerplate"
+        },
+        {
+          "id": "changelog",
+          "phase": 1,
+          "label": "CHANGELOG.md -> release (/cut-release)",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "No CHANGELOG.md exists in zalizniak-diff and no release cut was requested; doc-only note rides PR#1 without a version bump"
+        },
+        {
+          "id": "ai_state",
+          "phase": 1,
+          "label": ".ai_state.md",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "zalizniak-diff has no .ai_state.md; introducing one is outside the one-file-PR scope"
+        },
+        {
+          "id": "issues",
+          "phase": 1,
+          "label": "Issues (per-person task issues)",
+          "scope": "repo",
+          "status": "n/a",
+          "evidence": "No issue posting requested or authorized for this handoff; deliverable is the one-file PR (gasyoun/zalizniak-diff#1)"
+        },
+        {
+          "id": "gtd",
+          "phase": 2,
+          "label": "Uprava/GTD_NEXT_ACTIONS.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\GTD_NEXT_ACTIONS.md:30: - agent lane `@DO` (S, since 01-11-2026) — **P4 H7637 documentation corrections once MG rules**: correct the false \"zero commits\" bullet and the reversed TCP-sp"
+        },
+        {
+          "id": "handoffs_registry",
+          "phase": 2,
+          "label": "Uprava/handoffs/README.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\handoffs\\README.md:125: | H7744 | — | [H7744-OxAlpha_magenta-duck-vps_readme-updated-date-byline_05.11.26](https://github.com/gasyoun/Uprava/blob/main/handoffs/H7744-OxAlpha_magenta-du"
+        },
+        {
+          "id": "features_index",
+          "phase": 2,
+          "label": "SanskritLexicography/FEATURES_INDEX.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\SanskritLexicography\\FEATURES_INDEX.md:122: | 🟢 E42 | Kompozity `names.csv` | DCS proper-name compound (samāsa) splits with frequency vectors: surface form; constituent-stem split; part count; total corpu"
+        },
+        {
+          "id": "reuse_index",
+          "phase": 2,
+          "label": "Uprava/REUSE_INDEX.md (reusable assets)",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\REUSE_INDEX.md:42: | H6889 [netpath probe](https://github.com/gasyoun/Uprava/blob/main/tools/netpath_probe.py), [rotator](https://github.com/gasyoun/Uprava/blob/main/deploy/macboo"
+        },
+        {
+          "id": "kosha_manifest",
+          "phase": 2,
+          "label": "kosha/data/manifest/datasets.json",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "not a derived dataset"
+        },
+        {
+          "id": "data_layers_census",
+          "phase": 2,
+          "label": "Uprava/DATA_LAYERS_CENSUS.md",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "not large/local-only data (risk) and no open statistics cell to close"
+        },
+        {
+          "id": "project_interlinks",
+          "phase": 2,
+          "label": "Uprava/PROJECT_INTERLINKS.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\PROJECT_INTERLINKS.md:823: - [`README.md`](https://github.com/sanskrit-lexicon/csl-atlas/blob/main/data/pd/README.md) — family provenance + builder map for the 15 machine-readable files ("
+        },
+        {
+          "id": "skills_index",
+          "phase": 2,
+          "label": "root SKILLS_INDEX.md",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "artifact is not itself a skill/command"
+        },
+        {
+          "id": "articles",
+          "phase": 2,
+          "label": "Uprava/ARTICLES.md",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "artifact is not a paper (delegate to /articles-update when it is)"
+        },
+        {
+          "id": "danger_facts",
+          "phase": 2,
+          "label": "Uprava/DANGER_FACTS.md + context_facts.yaml",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\DANGER_FACTS.md:45: | **H2699 (16-08-2026): тела стенограмм сняты с tip Uprava.** Живут в приватном sibling [gasyoun/Uprava-stenogrammy-private](https://github.com/gasyoun/Uprava-s"
+        },
+        {
+          "id": "questions_log",
+          "phase": 2,
+          "label": "Uprava/QUESTIONS_LOG.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\QUESTIONS_LOG.md:112: | Q2607-24 | 10-07-2026 | 09-08-2026 | PROCESS-META | CommentaryStrategies | «А в X (MANUAL / README / CLAUDE.md / GEMINI / ROADMAP / GTD / .ai_state / FEATURES"
+        },
+        {
+          "id": "megabook",
+          "phase": 2,
+          "label": "Uprava/MEGABOOK.md",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "No thesis content: operational maintenance note about Dependabot automation; MEGABOOK is thesis-refinement-only"
+        },
+        {
+          "id": "skills_manual_ru",
+          "phase": 2,
+          "label": "Uprava/SKILLS_MANUAL_RU.md",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "no skill/tool contract changed"
+        },
+        {
+          "id": "hooks_index",
+          "phase": 2,
+          "label": "claude-config HOOKS_INDEX.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\claude-config\\HOOKS_INDEX.md:5: | [shunt_codex_check.py](https://github.com/gasyoun/opencode-config/blob/main/shunt/shunt_codex_check.py) | Bash (Codex PreToolUse) | 🛑 | open | the SAME 350-li"
+        },
+        {
+          "id": "repo_status_rollup",
+          "phase": 2,
+          "label": "Uprava/REPO_STATUS_ROLLUP.md",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\REPO_STATUS_ROLLUP.md:193: **Done (30-08-2026):** instruction-estate reforms P1+P3+P5 ([H3720](https://github.com/gasyoun/Uprava/blob/main/handoffs/archive/H3720-OxAlpha_claude-config_ins"
+        },
+        {
+          "id": "hub_manifest",
+          "phase": 2,
+          "label": "Uprava/tools/hub_manifest.json",
+          "scope": "org",
+          "status": "present",
+          "evidence": "C:\\Users\\COMPUTER\\Documents\\GitHub\\Uprava\\tools\\hub_manifest.json:26: \"path\": \"handoffs/README.md\","
+        },
+        {
+          "id": "auto_derived_views",
+          "phase": 2,
+          "label": "Auto-derived views (NEXT_UP/BOTTLENECKS/kanban/dashboards/HUB_STALENESS_REPORT)",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "auto -- never hand-edit; verify their SOURCES carry the change instead"
+        },
+        {
+          "id": "epistemic_registries",
+          "phase": 2,
+          "label": "FINDINGS x2 + 7 epistemic registries (ASSUMPTIONS/CONTRADICTIONS/GAPS/DEAD_ENDS/RECIPES/STALENESS/GLOSSARY, Uprava + SanskritLexicography)",
+          "scope": "org",
+          "status": "n/a",
+          "evidence": "One-line README maintenance note; no premises or findings introduced — the note only restates .github/dependabot.yml and .github/workflows/dependabot-auto-merge.yml (commits a5fd89a, 09874a2)"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "host": "DESKTOP-8N57E9U",
+    "git_head": "a5fd89a8217fd1f522978d52110ab362e3b38541",
+    "git_branch": "main",
+    "handoff": "H7743"
+  }
+}
